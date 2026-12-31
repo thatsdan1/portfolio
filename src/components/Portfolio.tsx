@@ -39,6 +39,13 @@ const systems = [
       "Career platform for 1,000+ learners that doubled mock-interview completion and improved résumé engagement.",
     stack: "OpenAI · Node.js · Power BI",
   },
+  {
+    index: "005",
+    title: "QueryLab — In Progress",
+    description:
+      "Text-to-SQL training testbed with SQLite execution grading, bounded queues, and experiment dashboards. Preliminary supervised runs improved accuracy from 20.7% to 37.0–37.6% across two seeds on 527 Spider dev questions; async vs. sequential comparisons are ongoing.",
+    stack: "Python · PyTorch · Hugging Face · SQLite · GRPO",
+  },
 ];
 
 const experience = [
